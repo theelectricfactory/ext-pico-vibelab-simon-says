@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Simplified Chinese. Every character used here must be in res/font/noto_sans_sc_subset.ttf, which
+    holds only the characters these strings use: a new character needs the font subset again, or it is
+    drawn in the system font.
+-->
+<resources>
+    <string name="app_name">Simon Says</string>
+
+    <!-- Setup panel -->
+    <string name="setup_title">选择游戏</string>
+    <string name="setup_subtitle">选择主题和要记住的物品数量</string>
+    <string name="setup_step_theme">主题</string>
+    <string name="setup_step_difficulty">难度</string>
+    <string name="setup_play">开始</string>
+    <string name="setup_loading">加载中</string>
+    <string name="language_switch">语言</string>
+    <string name="music_volume">音乐音量</string>
+    <string name="music_volume_down">调低</string>
+    <string name="music_volume_up">调高</string>
+
+    <!-- Themes -->
+    <string name="theme_classic">方块</string>
+    <string name="theme_presents">礼物</string>
+    <string name="theme_mushrooms">蘑菇</string>
+    <string name="theme_candy">糖果</string>
+
+    <!-- Difficulties -->
+    <string name="difficulty_easy">简单</string>
+    <string name="difficulty_medium">中等</string>
+    <string name="difficulty_hard">困难</string>
+    <string name="difficulty_items">个物品</string>
+    <string name="difficulty_chip_items">·  %d 个物品</string>
+
+    <!-- Stats and game over -->
+    <string name="best_streak">最佳连胜</string>
+    <string name="current_streak">本局连胜</string>
+    <string name="back_to_menu">返回菜单</string>
+    <string name="replay">再玩一次</string>
+    <string name="game_over_first">游戏</string>
+    <string name="game_over_second">结束</string>
+    <string name="new_best">新纪录！</string>
+
+    <!-- Milestones -->
+    <string name="milestone_round">第 %d 轮</string>
+    <string name="milestone_1">哇！</string>
+    <string name="milestone_2">势不可挡！</string>
+    <string name="milestone_3">传奇！</string>
+    <string name="milestone_4">记忆大师！</string>
+    <string name="milestone_5">西蒙算什么？</string>
+</resources>

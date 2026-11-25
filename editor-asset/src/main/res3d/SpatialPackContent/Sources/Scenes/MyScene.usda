@@ -1,0 +1,840 @@
+#usda 1.0
+(
+    customLayerData = {
+        string Copyright = "Copyright 2022 - 2024 PICO. All rights reserved."
+        string RuntimeVersion = "Runtime V6.1.0.0.rls.25"
+        string Version = "Spatial Editor V6.1.7"
+    }
+    defaultPrim = "Root"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "Root"
+{
+    reorder nameChildren = ["Glow", "Candy_blue_jelly", "Candy_cherries", "Candy_heart", "Candy_marshmallow", "Candy_ring", "Candy_star", "Mushrooms_champignon", "Mushrooms_chanterelle", "Mushrooms_enoki", "Mushrooms_eryngii", "Mushrooms_fly_agaric", "Mushrooms_honey", "Presents_square", "Presents_purple", "Presents_heart", "Presents_green", "Presents_blue", "Presents_6sided", "SimonSays_Title", "Glow_Title", "Pad"]
+    quatf xformOp:orient = (1, 0, 0, 0) (
+        customData = {
+            float3 euler = (0, 0, 0)
+        }
+    )
+    float3 xformOp:scale = (1, 1, 1)
+    float3 xformOp:translate = (0, 0, 0)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+    def Plane "Glow" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        uniform token axis = "Y"
+        custom double cornerRadius = 0
+        float3[] extent = [(-0.05, 0, -0.05), (0.05, 0, 0.05)]
+        double length = 0.10000000149011612
+        rel material:binding = </Root/Glow/Glow> (
+            bindMaterialAs = "weakerThanDescendants"
+        )
+        token visibility = "inherited"
+        double width = 0.10000000149011612
+        quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0) (
+            customData = {
+                float3 euler = (90, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (2.4133332, 2.4133334, 2.4133332)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def Material "Glow" (
+            customData = {
+                string blendingMode = "TRANSPARENT"
+                string materialType = "UNLIT"
+            }
+        )
+        {
+            token outputs:surface.connect = </Root/Glow/Glow/DefaultSurfaceShader.outputs:surface>
+
+            def Shader "DefaultSurfaceShader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                token outputs:surface
+            }
+        }
+    }
+
+    def "Candy_blue_jelly" (
+        prepend references = @Candy_blue_jelly.usdz@
+    )
+    {
+        float3[] extent = [(-0.099999994, -0.1, -0.029469967), (0.099999994, 0.1, 0.029469967)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Candy_blue_jelly"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Candy_cherries" (
+        prepend references = @Candy_cherries.usdz@
+    )
+    {
+        float3[] extent = [(-0.0794988, -0.086135045, -0.019946346), (0.09010588, 0.11386496, 0.028143065)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (0.92143136, 0, 0, 0.38854116) (
+            customData = {
+                float3 euler = (0, 0, 45.727516)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Candy_cherries"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Candy_heart" (
+        prepend references = @Candy_heart.usdz@
+    )
+    {
+        float3[] extent = [(-0.1045444, -0.11004236, -0.022944229), (0.09385598, 0.08995764, 0.025757888)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (-0.47728038, 0, 0, 0.8787511) (
+            customData = {
+                float3 euler = (-0, 0, -122.98414)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Candy_heart"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Candy_marshmallow" (
+        prepend references = @Candy_marshmallow.usdz@
+    )
+    {
+        float3[] extent = [(-0.1, -0.09707184, -0.03869978), (0.1, 0.09707184, 0.03869978)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Candy_marshmallow"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Candy_ring" (
+        prepend references = @Candy_ring.usdz@
+    )
+    {
+        float3[] extent = [(-0.0995054, -0.1, -0.028684841), (0.0995054, 0.1, 0.028684841)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Candy_ring"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Candy_star" (
+        prepend references = @Candy_star.usdz@
+    )
+    {
+        float3[] extent = [(-0.1, -0.097100236, -0.029779099), (0.1, 0.097100236, 0.029779099)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Candy_star" (
+                customData = {
+                    string blendingMode = "OPAQUE"
+                }
+            )
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:metallic = 0
+                    float inputs:metallic.connect = </Root/Candy_star/Materials/Candy_star/metallicTexture.outputs:b>
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = </Root/Candy_star/Materials/Candy_star/roughnessTexture.outputs:g>
+                }
+
+                over "roughnessTexture"
+                {
+                    float4 inputs:fallback = (0.5, 0.5, 0.5, 1)
+                    asset inputs:file = @../../.Library/Candy_star_1792615402756/0/93503396539007073.png@
+                    custom float spatial:AnisotropyLevel = 1
+                    custom int spatial:Col = 1
+                    custom float spatial:CompressionQuality = 0
+                    custom token spatial:CubeMapMode = "Auto"
+                    custom bool spatial:GenerateMipmap = 1
+                    custom token spatial:MaxSize = "MaxSize_1024"
+                    custom token spatial:MipmapFilter = "Mitchell"
+                    custom token spatial:MipmapMode = "Default"
+                    custom token spatial:ResizeFilter = "Mitchell"
+                    custom int spatial:Row = 1
+                    custom token spatial:SourceColorSpace = "raw"
+                    custom token spatial:TargetColorSpace = "raw"
+                    custom token spatial:TextureFilterMode = "LINEAR_MIPMAP_NEAREST"
+                    custom token spatial:TextureFormat = "RGBA8"
+                    custom token spatial:TextureShape = "Texture2D"
+                    custom token spatial:TextureType = "Default"
+                    custom bool spatial:YFlip = 0
+                }
+
+                over "metallicTexture"
+                {
+                    float4 inputs:fallback = (0.5, 0.5, 0.5, 1)
+                    asset inputs:file = @../../.Library/Candy_star_1792615402756/0/93503396539007073.png@
+                    custom float spatial:AnisotropyLevel = 1
+                    custom int spatial:Col = 1
+                    custom float spatial:CompressionQuality = 0
+                    custom token spatial:CubeMapMode = "Auto"
+                    custom bool spatial:GenerateMipmap = 1
+                    custom token spatial:MaxSize = "MaxSize_1024"
+                    custom token spatial:MipmapFilter = "Mitchell"
+                    custom token spatial:MipmapMode = "Default"
+                    custom token spatial:ResizeFilter = "Mitchell"
+                    custom int spatial:Row = 1
+                    custom token spatial:SourceColorSpace = "raw"
+                    custom token spatial:TargetColorSpace = "raw"
+                    custom token spatial:TextureFilterMode = "LINEAR_MIPMAP_NEAREST"
+                    custom token spatial:TextureFormat = "RGBA8"
+                    custom token spatial:TextureShape = "Texture2D"
+                    custom token spatial:TextureType = "Default"
+                    custom bool spatial:YFlip = 0
+                }
+            }
+        }
+    }
+
+    def "Mushrooms_champignon" (
+        prepend references = @Mushrooms_champignon.usdz@
+    )
+    {
+        reorder nameChildren = ["Materials", "Mushrooms_champignon"]
+        float3[] extent = [(-0.08088232, -0.08906378, -0.1), (0.08088232, 0.0890895, 0.1)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (0.70504975, 0, -0.7091578, 0) (
+            customData = {
+                float3 euler = (0, -90.33287, 0)
+            }
+        )
+        float3 xformOp:scale = (0.99999994, 1, 0.99999994)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Mushrooms_champignon"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Mushrooms_chanterelle" (
+        prepend references = @Mushrooms_chanterelle.usdz@
+    )
+    {
+        float3[] extent = [(-0.08398476, -0.08519303, -0.09997421), (0.084044665, 0.08527539, 0.1)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (0.7425535, 0, -0.6697868, 0) (
+            customData = {
+                float3 euler = (0, -84.10123, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Mushrooms_chanterelle"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Mushrooms_enoki" (
+        prepend references = @Mushrooms_enoki.usdz@
+    )
+    {
+        float3[] extent = [(-0.054662287, -0.10015068, -0.07941984), (0.054662287, 0.1, 0.07941984)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (0.64837086, 0, 0.76132464, 0) (
+            customData = {
+                float3 euler = (0, 99.16223, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Mushrooms_enoki"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Mushrooms_eryngii" (
+        prepend references = @Mushrooms_eryngii.usdz@
+    )
+    {
+        float3[] extent = [(-0.064726494, -0.1, -0.09253186), (0.064726494, 0.1, 0.09253186)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (0.7938008, 0, -0.6081779, 0) (
+            customData = {
+                float3 euler = (0, -74.91573, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Mushrooms_eryngii"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Mushrooms_fly_agaric" (
+        prepend references = @Mushrooms_fly_agaric.usdz@
+    )
+    {
+        float3[] extent = [(-0.09072602, -0.10001312, -0.088892266), (0.09074697, 0.09995408, 0.088892266)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (0.6876155, 0, -0.726075, 0) (
+            customData = {
+                float3 euler = (0, -93.1167, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Mushrooms_fly_agaric"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Mushrooms_honey" (
+        prepend references = @Mushrooms_honey.usdz@
+    )
+    {
+        float3[] extent = [(-0.04709343, -0.09998217, -0.07182234), (0.047164246, 0.099999994, 0.07182234)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (0.79775256, 0, -0.60298496, 0) (
+            customData = {
+                float3 euler = (0, -74.16796, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Mushrooms_honey"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Presents_square" (
+        prepend references = @Presents_square.usdz@
+    )
+    {
+        float3[] extent = [(-0.099975556, -0.08792682, -0.09999825), (0.099998266, 0.08796266, 0.09999834)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Presents_square"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Presents_purple" (
+        prepend references = @Presents_purple.usdz@
+    )
+    {
+        float3[] extent = [(-0.100011215, -0.08059246, -0.10001122), (0.100011215, 0.08058516, 0.10001122)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Presents_purple"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Presents_heart" (
+        prepend references = @Presents_heart.usdz@
+    )
+    {
+        float3[] extent = [(-0.10000159, -0.06950049, -0.09877761), (0.10000001, 0.06949036, 0.098777875)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Presents_heart"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Presents_green" (
+        prepend references = @Presents_green.usdz@
+    )
+    {
+        float3[] extent = [(-0.096082374, -0.063106224, -0.10001777), (0.096067026, 0.06311481, 0.10001783)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Presents_green"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Presents_blue" (
+        prepend references = @Presents_blue.usdz@
+    )
+    {
+        float3[] extent = [(-0.09594415, -0.045530915, -0.09999815), (0.09594469, 0.045534834, 0.099998)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Presents_blue"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Presents_6sided" (
+        prepend references = @Presents_6sided.usdz@
+    )
+    {
+        float3[] extent = [(-0.09999534, -0.08146989, -0.08953407), (0.09999534, 0.08145413, 0.08952405)]
+        token visibility = "invisible"
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Presents_6sided"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "SimonSays_Title" (
+        prepend references = @SimonSays_Title.usdz@
+    )
+    {
+        token visibility = "invisible"
+        quatf xformOp:orient = (0.7071067, 0.7071068, 0, 0)
+        float3 xformOp:scale = (1, 0.99999994, 0.99999994)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Says_A"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+
+            over "Says_S"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+
+            over "Says_S2"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+
+            over "Says_Y"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+
+            over "Simon_I"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+
+            over "Simon_M"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+
+            over "Simon_N"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+
+            over "Simon_O"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+
+            over "Simon_S"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+
+    def Plane "Glow_Title" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        uniform token axis = "Y"
+        custom double cornerRadius = 0
+        float3[] extent = [(-0.05, 0, -0.05), (0.05, 0, 0.05)]
+        double length = 0.10000000149011612
+        rel material:binding = </Root/Glow_Title/Glow_1> (
+            bindMaterialAs = "weakerThanDescendants"
+        )
+        token visibility = "invisible"
+        double width = 0.10000000149011612
+        quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0) (
+            customData = {
+                float3 euler = (90, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (46.621014, 2.4133327, 7.2078195)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def Material "Glow_1" (
+            customData = {
+                string blendingMode = "TRANSPARENT"
+                string materialType = "UNLIT"
+            }
+        )
+        {
+            token outputs:surface.connect = </Root/Glow_Title/Glow_1/DefaultSurfaceShader.outputs:surface>
+
+            def Shader "DefaultSurfaceShader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                token outputs:surface
+            }
+        }
+    }
+
+    def "Pad" (
+        prepend references = @Pad.usdz@
+    )
+    {
+        float3[] extent = [(-1, -1, -1), (1, 1, 1)]
+        quatf xformOp:orient = (0.7071065, 0.70710707, 2.980232e-8, -1.2560745e-15) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (0.0893334, 0.089333355, 0.08933334)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "Red_Cube_Mat"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                }
+            }
+        }
+    }
+}
+

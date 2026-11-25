@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Simon Says</string>
+
+    <!-- Setup panel -->
+    <string name="setup_title">CHOOSE YOUR GAME</string>
+    <string name="setup_subtitle">Pick a theme and how many items to remember</string>
+    <string name="setup_step_theme">THEME</string>
+    <string name="setup_step_difficulty">DIFFICULTY</string>
+    <string name="setup_play">PLAY</string>
+    <string name="setup_loading">LOADING</string>
+    <string name="language_switch">Language</string>
+    <string name="music_volume">Music volume</string>
+    <string name="music_volume_down">Quieter</string>
+    <string name="music_volume_up">Louder</string>
+    <!-- Each language's name in itself, the same in every language. -->
+    <string name="language_english" translatable="false">EN</string>
+    <string name="language_chinese" translatable="false">中文</string>
+
+    <!-- Themes -->
+    <string name="theme_classic">CUBES</string>
+    <string name="theme_presents">PRESENTS</string>
+    <string name="theme_mushrooms">MUSHROOMS</string>
+    <string name="theme_candy">CANDY</string>
+
+    <!-- Difficulties -->
+    <string name="difficulty_easy">EASY</string>
+    <string name="difficulty_medium">MEDIUM</string>
+    <string name="difficulty_hard">HARD</string>
+    <string name="difficulty_items">ITEMS</string>
+    <string name="difficulty_chip_items">·  %d ITEMS</string>
+
+    <!-- Stats and game over -->
+    <string name="best_streak">BEST STREAK</string>
+    <string name="current_streak">CURRENT STREAK</string>
+    <string name="back_to_menu">BACK TO MENU</string>
+    <string name="replay">REPLAY</string>
+    <string name="game_over_first">GAME</string>
+    <string name="game_over_second">OVER</string>
+    <string name="new_best">NEW BEST!</string>
+
+    <!-- Milestones -->
+    <string name="milestone_round">ROUND %d</string>
+    <string name="milestone_1">WOW!</string>
+    <string name="milestone_2">UNSTOPPABLE!</string>
+    <string name="milestone_3">LEGENDARY!</string>
+    <string name="milestone_4">MEMORY MASTER!</string>
+    <string name="milestone_5">SIMON WHO?</string>
+</resources>
