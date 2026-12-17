@@ -39,7 +39,7 @@ import kotlin.math.round
  * two lambdas. Positions are in **meters**, and an [AttachmentPanel] declared without a `size` wraps
  * its content, so a panel's real size comes from Compose.
  *
- * The scene comes from the `:editor-asset` module — see [loadEditorScene].
+ * The scene comes from the bundle packed into the app's assets — see [loadEditorScene].
  *
  * State lives here and the panels stay stateless.
  */

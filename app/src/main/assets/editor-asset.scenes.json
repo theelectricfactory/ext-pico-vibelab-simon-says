@@ -1,0 +1,6314 @@
+{
+  "activeScenePath": "Sources/Scenes/MyScene.usda",
+  "detail": "full",
+  "scenes": [
+    {
+      "bundlePath": "Sources/Scenes/MyScene.usda",
+      "container": {
+        "appContainer": "WindowContainer",
+        "bounded": true,
+        "contentHost": "SpatialView",
+        "coordinateSystem": "right-handed, meters",
+        "editorType": "Volume",
+        "isDefault": false,
+        "showUISample": false,
+        "sizeDp": [
+          320,
+          320,
+          320
+        ],
+        "sizeMeters": [
+          0.25599998235702515,
+          0.25599998235702515,
+          0.25599998235702515
+        ],
+        "source": "editor-viewport-container-settings",
+        "spaceRequirement": "SharedSpace",
+        "unit": "DevicePoint",
+        "usageHint": "Use WindowContainer with SpatialView and keep loaded content inside the authored volume."
+      },
+      "entities": [
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Glow",
+          "name": "Glow",
+          "parentPath": "Root",
+          "path": "Root/Glow",
+          "protocolEntityId": "entity_131533313310458345",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.7071068286895752,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              2.4133331775665283,
+              2.4133334159851074,
+              2.4133331775665283
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Glow/Glow",
+          "name": "Glow",
+          "parentPath": "Root/Glow",
+          "path": "Root/Glow/Glow",
+          "protocolEntityId": "entity_131533313310458346",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_blue_jelly",
+          "name": "Candy_blue_jelly",
+          "parentPath": "Root",
+          "path": "Root/Candy_blue_jelly",
+          "protocolEntityId": "entity_131533313310458347",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_blue_jelly/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Candy_blue_jelly",
+          "path": "Root/Candy_blue_jelly/Materials",
+          "protocolEntityId": "entity_131533313310458348",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_blue_jelly/Materials/Candy_blue_jelly",
+          "name": "Candy_blue_jelly",
+          "parentPath": "Root/Candy_blue_jelly/Materials",
+          "path": "Root/Candy_blue_jelly/Materials/Candy_blue_jelly",
+          "protocolEntityId": "entity_131533313310458349",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_blue_jelly/Candy_blue_jelly",
+          "name": "Candy_blue_jelly",
+          "parentPath": "Root/Candy_blue_jelly",
+          "path": "Root/Candy_blue_jelly/Candy_blue_jelly",
+          "protocolEntityId": "entity_131533313310458350",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_cherries",
+          "name": "Candy_cherries",
+          "parentPath": "Root",
+          "path": "Root/Candy_cherries",
+          "protocolEntityId": "entity_131533313310458351",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0.38854116201400757,
+              0.9214313626289368
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_cherries/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Candy_cherries",
+          "path": "Root/Candy_cherries/Materials",
+          "protocolEntityId": "entity_131533313310458352",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_cherries/Materials/Candy_cherries",
+          "name": "Candy_cherries",
+          "parentPath": "Root/Candy_cherries/Materials",
+          "path": "Root/Candy_cherries/Materials/Candy_cherries",
+          "protocolEntityId": "entity_131533313310458353",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_cherries/Candy_cherries",
+          "name": "Candy_cherries",
+          "parentPath": "Root/Candy_cherries",
+          "path": "Root/Candy_cherries/Candy_cherries",
+          "protocolEntityId": "entity_131533313310458354",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_heart",
+          "name": "Candy_heart",
+          "parentPath": "Root",
+          "path": "Root/Candy_heart",
+          "protocolEntityId": "entity_131533313310458355",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0.8787510991096497,
+              -0.4772803783416748
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_heart/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Candy_heart",
+          "path": "Root/Candy_heart/Materials",
+          "protocolEntityId": "entity_131533313310458356",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_heart/Materials/Candy_heart",
+          "name": "Candy_heart",
+          "parentPath": "Root/Candy_heart/Materials",
+          "path": "Root/Candy_heart/Materials/Candy_heart",
+          "protocolEntityId": "entity_131533313310458357",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_heart/Candy_heart",
+          "name": "Candy_heart",
+          "parentPath": "Root/Candy_heart",
+          "path": "Root/Candy_heart/Candy_heart",
+          "protocolEntityId": "entity_131533313310458358",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_marshmallow",
+          "name": "Candy_marshmallow",
+          "parentPath": "Root",
+          "path": "Root/Candy_marshmallow",
+          "protocolEntityId": "entity_131533313310458359",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_marshmallow/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Candy_marshmallow",
+          "path": "Root/Candy_marshmallow/Materials",
+          "protocolEntityId": "entity_131533313310458360",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_marshmallow/Materials/Candy_marshmallow",
+          "name": "Candy_marshmallow",
+          "parentPath": "Root/Candy_marshmallow/Materials",
+          "path": "Root/Candy_marshmallow/Materials/Candy_marshmallow",
+          "protocolEntityId": "entity_131533313310458361",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_marshmallow/Candy_marshmallow",
+          "name": "Candy_marshmallow",
+          "parentPath": "Root/Candy_marshmallow",
+          "path": "Root/Candy_marshmallow/Candy_marshmallow",
+          "protocolEntityId": "entity_131533313310458362",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_ring",
+          "name": "Candy_ring",
+          "parentPath": "Root",
+          "path": "Root/Candy_ring",
+          "protocolEntityId": "entity_131533313310458363",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_ring/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Candy_ring",
+          "path": "Root/Candy_ring/Materials",
+          "protocolEntityId": "entity_131533313310458364",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_ring/Materials/Candy_ring",
+          "name": "Candy_ring",
+          "parentPath": "Root/Candy_ring/Materials",
+          "path": "Root/Candy_ring/Materials/Candy_ring",
+          "protocolEntityId": "entity_131533313310458365",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_ring/Candy_ring",
+          "name": "Candy_ring",
+          "parentPath": "Root/Candy_ring",
+          "path": "Root/Candy_ring/Candy_ring",
+          "protocolEntityId": "entity_131533313310458366",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_star",
+          "name": "Candy_star",
+          "parentPath": "Root",
+          "path": "Root/Candy_star",
+          "protocolEntityId": "entity_131533313310458367",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_star/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Candy_star",
+          "path": "Root/Candy_star/Materials",
+          "protocolEntityId": "entity_131533313310458368",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_star/Materials/Candy_star",
+          "name": "Candy_star",
+          "parentPath": "Root/Candy_star/Materials",
+          "path": "Root/Candy_star/Materials/Candy_star",
+          "protocolEntityId": "entity_131533313310458369",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candy_star/Candy_star",
+          "name": "Candy_star",
+          "parentPath": "Root/Candy_star",
+          "path": "Root/Candy_star/Candy_star",
+          "protocolEntityId": "entity_131533313310458370",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_champignon",
+          "name": "Mushrooms_champignon",
+          "parentPath": "Root",
+          "path": "Root/Mushrooms_champignon",
+          "protocolEntityId": "entity_131533313310458371",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              -0.7091578841209412,
+              0,
+              0.7050497531890869
+            ],
+            "scale": [
+              0.9999999403953552,
+              1,
+              0.9999999403953552
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_champignon/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Mushrooms_champignon",
+          "path": "Root/Mushrooms_champignon/Materials",
+          "protocolEntityId": "entity_131533313310458372",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_champignon/Materials/Mushrooms_champignon",
+          "name": "Mushrooms_champignon",
+          "parentPath": "Root/Mushrooms_champignon/Materials",
+          "path": "Root/Mushrooms_champignon/Materials/Mushrooms_champignon",
+          "protocolEntityId": "entity_131533313310458373",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_champignon/Mushrooms_champignon",
+          "name": "Mushrooms_champignon",
+          "parentPath": "Root/Mushrooms_champignon",
+          "path": "Root/Mushrooms_champignon/Mushrooms_champignon",
+          "protocolEntityId": "entity_131533313310458374",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_chanterelle",
+          "name": "Mushrooms_chanterelle",
+          "parentPath": "Root",
+          "path": "Root/Mushrooms_chanterelle",
+          "protocolEntityId": "entity_131533313310458375",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              -0.669786810874939,
+              0,
+              0.7425534725189209
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_chanterelle/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Mushrooms_chanterelle",
+          "path": "Root/Mushrooms_chanterelle/Materials",
+          "protocolEntityId": "entity_131533313310458376",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_chanterelle/Materials/Mushrooms_chanterelle",
+          "name": "Mushrooms_chanterelle",
+          "parentPath": "Root/Mushrooms_chanterelle/Materials",
+          "path": "Root/Mushrooms_chanterelle/Materials/Mushrooms_chanterelle",
+          "protocolEntityId": "entity_131533313310458377",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_chanterelle/Mushrooms_chanterelle",
+          "name": "Mushrooms_chanterelle",
+          "parentPath": "Root/Mushrooms_chanterelle",
+          "path": "Root/Mushrooms_chanterelle/Mushrooms_chanterelle",
+          "protocolEntityId": "entity_131533313310458378",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_enoki",
+          "name": "Mushrooms_enoki",
+          "parentPath": "Root",
+          "path": "Root/Mushrooms_enoki",
+          "protocolEntityId": "entity_131533313310458379",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0.7613246440887451,
+              0,
+              0.6483708620071411
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_enoki/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Mushrooms_enoki",
+          "path": "Root/Mushrooms_enoki/Materials",
+          "protocolEntityId": "entity_131533313310458380",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_enoki/Materials/Mushrooms_enoki",
+          "name": "Mushrooms_enoki",
+          "parentPath": "Root/Mushrooms_enoki/Materials",
+          "path": "Root/Mushrooms_enoki/Materials/Mushrooms_enoki",
+          "protocolEntityId": "entity_131533313310458381",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_enoki/Mushrooms_enoki",
+          "name": "Mushrooms_enoki",
+          "parentPath": "Root/Mushrooms_enoki",
+          "path": "Root/Mushrooms_enoki/Mushrooms_enoki",
+          "protocolEntityId": "entity_131533313310458382",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_eryngii",
+          "name": "Mushrooms_eryngii",
+          "parentPath": "Root",
+          "path": "Root/Mushrooms_eryngii",
+          "protocolEntityId": "entity_131533313310458383",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              -0.608177900314331,
+              0,
+              0.7938007712364197
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_eryngii/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Mushrooms_eryngii",
+          "path": "Root/Mushrooms_eryngii/Materials",
+          "protocolEntityId": "entity_131533313310458384",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_eryngii/Materials/Mushrooms_eryngii",
+          "name": "Mushrooms_eryngii",
+          "parentPath": "Root/Mushrooms_eryngii/Materials",
+          "path": "Root/Mushrooms_eryngii/Materials/Mushrooms_eryngii",
+          "protocolEntityId": "entity_131533313310458385",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_eryngii/Mushrooms_eryngii",
+          "name": "Mushrooms_eryngii",
+          "parentPath": "Root/Mushrooms_eryngii",
+          "path": "Root/Mushrooms_eryngii/Mushrooms_eryngii",
+          "protocolEntityId": "entity_131533313310458386",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_fly_agaric",
+          "name": "Mushrooms_fly_agaric",
+          "parentPath": "Root",
+          "path": "Root/Mushrooms_fly_agaric",
+          "protocolEntityId": "entity_131533313310458387",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              -0.7260749936103821,
+              0,
+              0.6876155138015747
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_fly_agaric/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Mushrooms_fly_agaric",
+          "path": "Root/Mushrooms_fly_agaric/Materials",
+          "protocolEntityId": "entity_131533313310458388",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_fly_agaric/Materials/Mushrooms_fly_agaric",
+          "name": "Mushrooms_fly_agaric",
+          "parentPath": "Root/Mushrooms_fly_agaric/Materials",
+          "path": "Root/Mushrooms_fly_agaric/Materials/Mushrooms_fly_agaric",
+          "protocolEntityId": "entity_131533313310458389",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_fly_agaric/Mushrooms_fly_agaric",
+          "name": "Mushrooms_fly_agaric",
+          "parentPath": "Root/Mushrooms_fly_agaric",
+          "path": "Root/Mushrooms_fly_agaric/Mushrooms_fly_agaric",
+          "protocolEntityId": "entity_131533313310458390",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_honey",
+          "name": "Mushrooms_honey",
+          "parentPath": "Root",
+          "path": "Root/Mushrooms_honey",
+          "protocolEntityId": "entity_131533313310458391",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              -0.6029849648475647,
+              0,
+              0.7977525591850281
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_honey/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Mushrooms_honey",
+          "path": "Root/Mushrooms_honey/Materials",
+          "protocolEntityId": "entity_131533313310458392",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_honey/Materials/Mushrooms_honey",
+          "name": "Mushrooms_honey",
+          "parentPath": "Root/Mushrooms_honey/Materials",
+          "path": "Root/Mushrooms_honey/Materials/Mushrooms_honey",
+          "protocolEntityId": "entity_131533313310458393",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Mushrooms_honey/Mushrooms_honey",
+          "name": "Mushrooms_honey",
+          "parentPath": "Root/Mushrooms_honey",
+          "path": "Root/Mushrooms_honey/Mushrooms_honey",
+          "protocolEntityId": "entity_131533313310458394",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_square",
+          "name": "Presents_square",
+          "parentPath": "Root",
+          "path": "Root/Presents_square",
+          "protocolEntityId": "entity_131533313310458395",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_square/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Presents_square",
+          "path": "Root/Presents_square/Materials",
+          "protocolEntityId": "entity_131533313310458396",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_square/Materials/Presents_square",
+          "name": "Presents_square",
+          "parentPath": "Root/Presents_square/Materials",
+          "path": "Root/Presents_square/Materials/Presents_square",
+          "protocolEntityId": "entity_131533313310458397",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_square/Presents_square",
+          "name": "Presents_square",
+          "parentPath": "Root/Presents_square",
+          "path": "Root/Presents_square/Presents_square",
+          "protocolEntityId": "entity_131533313310458398",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_purple",
+          "name": "Presents_purple",
+          "parentPath": "Root",
+          "path": "Root/Presents_purple",
+          "protocolEntityId": "entity_131533313310458399",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_purple/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Presents_purple",
+          "path": "Root/Presents_purple/Materials",
+          "protocolEntityId": "entity_131533313310458400",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_purple/Materials/Presents_purple",
+          "name": "Presents_purple",
+          "parentPath": "Root/Presents_purple/Materials",
+          "path": "Root/Presents_purple/Materials/Presents_purple",
+          "protocolEntityId": "entity_131533313310458401",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_purple/Presents_purple",
+          "name": "Presents_purple",
+          "parentPath": "Root/Presents_purple",
+          "path": "Root/Presents_purple/Presents_purple",
+          "protocolEntityId": "entity_131533313310458402",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_heart",
+          "name": "Presents_heart",
+          "parentPath": "Root",
+          "path": "Root/Presents_heart",
+          "protocolEntityId": "entity_131533313310458403",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_heart/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Presents_heart",
+          "path": "Root/Presents_heart/Materials",
+          "protocolEntityId": "entity_131533313310458404",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_heart/Materials/Presents_heart",
+          "name": "Presents_heart",
+          "parentPath": "Root/Presents_heart/Materials",
+          "path": "Root/Presents_heart/Materials/Presents_heart",
+          "protocolEntityId": "entity_131533313310458405",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_heart/Presents_heart",
+          "name": "Presents_heart",
+          "parentPath": "Root/Presents_heart",
+          "path": "Root/Presents_heart/Presents_heart",
+          "protocolEntityId": "entity_131533313310458406",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_green",
+          "name": "Presents_green",
+          "parentPath": "Root",
+          "path": "Root/Presents_green",
+          "protocolEntityId": "entity_131533313310458407",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_green/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Presents_green",
+          "path": "Root/Presents_green/Materials",
+          "protocolEntityId": "entity_131533313310458408",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_green/Materials/Presents_green",
+          "name": "Presents_green",
+          "parentPath": "Root/Presents_green/Materials",
+          "path": "Root/Presents_green/Materials/Presents_green",
+          "protocolEntityId": "entity_131533313310458409",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_green/Presents_green",
+          "name": "Presents_green",
+          "parentPath": "Root/Presents_green",
+          "path": "Root/Presents_green/Presents_green",
+          "protocolEntityId": "entity_131533313310458410",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_blue",
+          "name": "Presents_blue",
+          "parentPath": "Root",
+          "path": "Root/Presents_blue",
+          "protocolEntityId": "entity_131533313310458411",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_blue/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Presents_blue",
+          "path": "Root/Presents_blue/Materials",
+          "protocolEntityId": "entity_131533313310458412",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_blue/Materials/Presents_blue",
+          "name": "Presents_blue",
+          "parentPath": "Root/Presents_blue/Materials",
+          "path": "Root/Presents_blue/Materials/Presents_blue",
+          "protocolEntityId": "entity_131533313310458413",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_blue/Presents_blue",
+          "name": "Presents_blue",
+          "parentPath": "Root/Presents_blue",
+          "path": "Root/Presents_blue/Presents_blue",
+          "protocolEntityId": "entity_131533313310458414",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_6sided",
+          "name": "Presents_6sided",
+          "parentPath": "Root",
+          "path": "Root/Presents_6sided",
+          "protocolEntityId": "entity_131533313310458415",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_6sided/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Presents_6sided",
+          "path": "Root/Presents_6sided/Materials",
+          "protocolEntityId": "entity_131533313310458416",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_6sided/Materials/Presents_6sided",
+          "name": "Presents_6sided",
+          "parentPath": "Root/Presents_6sided/Materials",
+          "path": "Root/Presents_6sided/Materials/Presents_6sided",
+          "protocolEntityId": "entity_131533313310458417",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Presents_6sided/Presents_6sided",
+          "name": "Presents_6sided",
+          "parentPath": "Root/Presents_6sided",
+          "path": "Root/Presents_6sided/Presents_6sided",
+          "protocolEntityId": "entity_131533313310458418",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title",
+          "name": "SimonSays_Title",
+          "parentPath": "Root",
+          "path": "Root/SimonSays_Title",
+          "protocolEntityId": "entity_131533313310458419",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.7071068286895752,
+              0,
+              0,
+              0.7071067094802856
+            ],
+            "scale": [
+              1,
+              0.9999999403953552,
+              0.9999999403953552
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Materials",
+          "name": "Materials",
+          "parentPath": "Root/SimonSays_Title",
+          "path": "Root/SimonSays_Title/Materials",
+          "protocolEntityId": "entity_131533313310458420",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Says_A",
+          "name": "Says_A",
+          "parentPath": "Root/SimonSays_Title/Materials",
+          "path": "Root/SimonSays_Title/Materials/Says_A",
+          "protocolEntityId": "entity_131533313310458421",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Says_S",
+          "name": "Says_S",
+          "parentPath": "Root/SimonSays_Title/Materials",
+          "path": "Root/SimonSays_Title/Materials/Says_S",
+          "protocolEntityId": "entity_131533313310458422",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Says_S2",
+          "name": "Says_S2",
+          "parentPath": "Root/SimonSays_Title/Materials",
+          "path": "Root/SimonSays_Title/Materials/Says_S2",
+          "protocolEntityId": "entity_131533313310458423",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Says_Y",
+          "name": "Says_Y",
+          "parentPath": "Root/SimonSays_Title/Materials",
+          "path": "Root/SimonSays_Title/Materials/Says_Y",
+          "protocolEntityId": "entity_131533313310458424",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Simon_I",
+          "name": "Simon_I",
+          "parentPath": "Root/SimonSays_Title/Materials",
+          "path": "Root/SimonSays_Title/Materials/Simon_I",
+          "protocolEntityId": "entity_131533313310458425",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Simon_M",
+          "name": "Simon_M",
+          "parentPath": "Root/SimonSays_Title/Materials",
+          "path": "Root/SimonSays_Title/Materials/Simon_M",
+          "protocolEntityId": "entity_131533313310458426",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Simon_N",
+          "name": "Simon_N",
+          "parentPath": "Root/SimonSays_Title/Materials",
+          "path": "Root/SimonSays_Title/Materials/Simon_N",
+          "protocolEntityId": "entity_131533313310458427",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Simon_O",
+          "name": "Simon_O",
+          "parentPath": "Root/SimonSays_Title/Materials",
+          "path": "Root/SimonSays_Title/Materials/Simon_O",
+          "protocolEntityId": "entity_131533313310458428",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Simon_S",
+          "name": "Simon_S",
+          "parentPath": "Root/SimonSays_Title/Materials",
+          "path": "Root/SimonSays_Title/Materials/Simon_S",
+          "protocolEntityId": "entity_131533313310458429",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Says_A",
+          "name": "Says_A",
+          "parentPath": "Root/SimonSays_Title",
+          "path": "Root/SimonSays_Title/Says_A",
+          "protocolEntityId": "entity_131533313310458430",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.9659906029701233,
+              0,
+              0.005815953016281128
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Says_A/Says_A",
+          "name": "Says_A",
+          "parentPath": "Root/SimonSays_Title/Says_A",
+          "path": "Root/SimonSays_Title/Says_A/Says_A",
+          "protocolEntityId": "entity_131533313310458431",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Says_S",
+          "name": "Says_S",
+          "parentPath": "Root/SimonSays_Title",
+          "path": "Root/SimonSays_Title/Says_S",
+          "protocolEntityId": "entity_131533313310458432",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.47362253069877625,
+              0,
+              0.003726391354575753
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Says_S/Says_S",
+          "name": "Says_S",
+          "parentPath": "Root/SimonSays_Title/Says_S",
+          "path": "Root/SimonSays_Title/Says_S/Says_S",
+          "protocolEntityId": "entity_131533313310458433",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Says_S2",
+          "name": "Says_S2",
+          "parentPath": "Root/SimonSays_Title",
+          "path": "Root/SimonSays_Title/Says_S2",
+          "protocolEntityId": "entity_131533313310458434",
+          "resources": {},
+          "transform": {
+            "position": [
+              1.9654803276062012,
+              0,
+              0.0037263836711645126
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Says_S2/Says_S2",
+          "name": "Says_S2",
+          "parentPath": "Root/SimonSays_Title/Says_S2",
+          "path": "Root/SimonSays_Title/Says_S2/Says_S2",
+          "protocolEntityId": "entity_131533313310458435",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Says_Y",
+          "name": "Says_Y",
+          "parentPath": "Root/SimonSays_Title",
+          "path": "Root/SimonSays_Title/Says_Y",
+          "protocolEntityId": "entity_131533313310458436",
+          "resources": {},
+          "transform": {
+            "position": [
+              1.4820728302001953,
+              0,
+              -0.049056366086006165
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Says_Y/Says_Y",
+          "name": "Says_Y",
+          "parentPath": "Root/SimonSays_Title/Says_Y",
+          "path": "Root/SimonSays_Title/Says_Y/Says_Y",
+          "protocolEntityId": "entity_131533313310458437",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Simon_I",
+          "name": "Simon_I",
+          "parentPath": "Root/SimonSays_Title",
+          "path": "Root/SimonSays_Title/Simon_I",
+          "protocolEntityId": "entity_131533313310458438",
+          "resources": {},
+          "transform": {
+            "position": [
+              -1.6360915899276733,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Simon_I/Simon_I",
+          "name": "Simon_I",
+          "parentPath": "Root/SimonSays_Title/Simon_I",
+          "path": "Root/SimonSays_Title/Simon_I/Simon_I",
+          "protocolEntityId": "entity_131533313310458439",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Simon_M",
+          "name": "Simon_M",
+          "parentPath": "Root/SimonSays_Title",
+          "path": "Root/SimonSays_Title/Simon_M",
+          "protocolEntityId": "entity_131533313310458440",
+          "resources": {},
+          "transform": {
+            "position": [
+              -1.2228624820709229,
+              0,
+              -0.0027309712022542953
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Simon_M/Simon_M",
+          "name": "Simon_M",
+          "parentPath": "Root/SimonSays_Title/Simon_M",
+          "path": "Root/SimonSays_Title/Simon_M/Simon_M",
+          "protocolEntityId": "entity_131533313310458441",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Simon_N",
+          "name": "Simon_N",
+          "parentPath": "Root/SimonSays_Title",
+          "path": "Root/SimonSays_Title/Simon_N",
+          "protocolEntityId": "entity_131533313310458442",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.13996794819831848,
+              0,
+              0.0001419554464519024
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Simon_N/Simon_N",
+          "name": "Simon_N",
+          "parentPath": "Root/SimonSays_Title/Simon_N",
+          "path": "Root/SimonSays_Title/Simon_N/Simon_N",
+          "protocolEntityId": "entity_131533313310458443",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Simon_O",
+          "name": "Simon_O",
+          "parentPath": "Root/SimonSays_Title",
+          "path": "Root/SimonSays_Title/Simon_O",
+          "protocolEntityId": "entity_131533313310458444",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.6495854258537292,
+              0,
+              -0.00002606238194857724
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Simon_O/Simon_O",
+          "name": "Simon_O",
+          "parentPath": "Root/SimonSays_Title/Simon_O",
+          "path": "Root/SimonSays_Title/Simon_O/Simon_O",
+          "protocolEntityId": "entity_131533313310458445",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Simon_S",
+          "name": "Simon_S",
+          "parentPath": "Root/SimonSays_Title",
+          "path": "Root/SimonSays_Title/Simon_S",
+          "protocolEntityId": "entity_131533313310458446",
+          "resources": {},
+          "transform": {
+            "position": [
+              -1.9630672931671143,
+              0,
+              0.0037263960111886263
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SimonSays_Title/Simon_S/Simon_S",
+          "name": "Simon_S",
+          "parentPath": "Root/SimonSays_Title/Simon_S",
+          "path": "Root/SimonSays_Title/Simon_S/Simon_S",
+          "protocolEntityId": "entity_131533313310458447",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Glow_Title",
+          "name": "Glow_Title",
+          "parentPath": "Root",
+          "path": "Root/Glow_Title",
+          "protocolEntityId": "entity_131533313310458448",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.7071068286895752,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              46.62101364135742,
+              2.41333270072937,
+              7.20781946182251
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Glow_Title/Glow_1",
+          "name": "Glow_1",
+          "parentPath": "Root/Glow_Title",
+          "path": "Root/Glow_Title/Glow_1",
+          "protocolEntityId": "entity_131533313310458449",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pad",
+          "name": "Pad",
+          "parentPath": "Root",
+          "path": "Root/Pad",
+          "protocolEntityId": "entity_131533313310458450",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.7071070671081543,
+              2.9802318834981634e-8,
+              0,
+              0.7071064710617065
+            ],
+            "scale": [
+              0.08933340013027191,
+              0.08933335542678833,
+              0.08933334052562714
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pad/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Pad",
+          "path": "Root/Pad/Materials",
+          "protocolEntityId": "entity_131533313310458451",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pad/Materials/Red_Cube_Mat",
+          "name": "Red_Cube_Mat",
+          "parentPath": "Root/Pad/Materials",
+          "path": "Root/Pad/Materials/Red_Cube_Mat",
+          "protocolEntityId": "entity_131533313310458452",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pad/Pad",
+          "name": "Pad",
+          "parentPath": "Root/Pad",
+          "path": "Root/Pad/Pad",
+          "protocolEntityId": "entity_131533313310458453",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "entityCount": 109,
+      "guid": "a9295c9a-2a45-46ac-a476-674b4b40723c",
+      "hierarchy": [
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "entityId": "scene:myscene:Root/Glow/Glow",
+              "name": "Glow",
+              "path": "Root/Glow/Glow",
+              "protocolEntityId": "entity_131533313310458346",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Glow",
+          "name": "Glow",
+          "path": "Root/Glow",
+          "protocolEntityId": "entity_131533313310458345",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.7071068286895752,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              2.4133331775665283,
+              2.4133334159851074,
+              2.4133331775665283
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candy_blue_jelly/Materials/Candy_blue_jelly",
+                  "name": "Candy_blue_jelly",
+                  "path": "Root/Candy_blue_jelly/Materials/Candy_blue_jelly",
+                  "protocolEntityId": "entity_131533313310458349",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candy_blue_jelly/Materials",
+              "name": "Materials",
+              "path": "Root/Candy_blue_jelly/Materials",
+              "protocolEntityId": "entity_131533313310458348",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Candy_blue_jelly/Candy_blue_jelly",
+              "name": "Candy_blue_jelly",
+              "path": "Root/Candy_blue_jelly/Candy_blue_jelly",
+              "protocolEntityId": "entity_131533313310458350",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Candy_blue_jelly",
+          "name": "Candy_blue_jelly",
+          "path": "Root/Candy_blue_jelly",
+          "protocolEntityId": "entity_131533313310458347",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candy_cherries/Materials/Candy_cherries",
+                  "name": "Candy_cherries",
+                  "path": "Root/Candy_cherries/Materials/Candy_cherries",
+                  "protocolEntityId": "entity_131533313310458353",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candy_cherries/Materials",
+              "name": "Materials",
+              "path": "Root/Candy_cherries/Materials",
+              "protocolEntityId": "entity_131533313310458352",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Candy_cherries/Candy_cherries",
+              "name": "Candy_cherries",
+              "path": "Root/Candy_cherries/Candy_cherries",
+              "protocolEntityId": "entity_131533313310458354",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Candy_cherries",
+          "name": "Candy_cherries",
+          "path": "Root/Candy_cherries",
+          "protocolEntityId": "entity_131533313310458351",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0.38854116201400757,
+              0.9214313626289368
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candy_heart/Materials/Candy_heart",
+                  "name": "Candy_heart",
+                  "path": "Root/Candy_heart/Materials/Candy_heart",
+                  "protocolEntityId": "entity_131533313310458357",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candy_heart/Materials",
+              "name": "Materials",
+              "path": "Root/Candy_heart/Materials",
+              "protocolEntityId": "entity_131533313310458356",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Candy_heart/Candy_heart",
+              "name": "Candy_heart",
+              "path": "Root/Candy_heart/Candy_heart",
+              "protocolEntityId": "entity_131533313310458358",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Candy_heart",
+          "name": "Candy_heart",
+          "path": "Root/Candy_heart",
+          "protocolEntityId": "entity_131533313310458355",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0.8787510991096497,
+              -0.4772803783416748
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candy_marshmallow/Materials/Candy_marshmallow",
+                  "name": "Candy_marshmallow",
+                  "path": "Root/Candy_marshmallow/Materials/Candy_marshmallow",
+                  "protocolEntityId": "entity_131533313310458361",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candy_marshmallow/Materials",
+              "name": "Materials",
+              "path": "Root/Candy_marshmallow/Materials",
+              "protocolEntityId": "entity_131533313310458360",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Candy_marshmallow/Candy_marshmallow",
+              "name": "Candy_marshmallow",
+              "path": "Root/Candy_marshmallow/Candy_marshmallow",
+              "protocolEntityId": "entity_131533313310458362",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Candy_marshmallow",
+          "name": "Candy_marshmallow",
+          "path": "Root/Candy_marshmallow",
+          "protocolEntityId": "entity_131533313310458359",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candy_ring/Materials/Candy_ring",
+                  "name": "Candy_ring",
+                  "path": "Root/Candy_ring/Materials/Candy_ring",
+                  "protocolEntityId": "entity_131533313310458365",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candy_ring/Materials",
+              "name": "Materials",
+              "path": "Root/Candy_ring/Materials",
+              "protocolEntityId": "entity_131533313310458364",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Candy_ring/Candy_ring",
+              "name": "Candy_ring",
+              "path": "Root/Candy_ring/Candy_ring",
+              "protocolEntityId": "entity_131533313310458366",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Candy_ring",
+          "name": "Candy_ring",
+          "path": "Root/Candy_ring",
+          "protocolEntityId": "entity_131533313310458363",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candy_star/Materials/Candy_star",
+                  "name": "Candy_star",
+                  "path": "Root/Candy_star/Materials/Candy_star",
+                  "protocolEntityId": "entity_131533313310458369",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candy_star/Materials",
+              "name": "Materials",
+              "path": "Root/Candy_star/Materials",
+              "protocolEntityId": "entity_131533313310458368",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Candy_star/Candy_star",
+              "name": "Candy_star",
+              "path": "Root/Candy_star/Candy_star",
+              "protocolEntityId": "entity_131533313310458370",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Candy_star",
+          "name": "Candy_star",
+          "path": "Root/Candy_star",
+          "protocolEntityId": "entity_131533313310458367",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Mushrooms_champignon/Materials/Mushrooms_champignon",
+                  "name": "Mushrooms_champignon",
+                  "path": "Root/Mushrooms_champignon/Materials/Mushrooms_champignon",
+                  "protocolEntityId": "entity_131533313310458373",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Mushrooms_champignon/Materials",
+              "name": "Materials",
+              "path": "Root/Mushrooms_champignon/Materials",
+              "protocolEntityId": "entity_131533313310458372",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Mushrooms_champignon/Mushrooms_champignon",
+              "name": "Mushrooms_champignon",
+              "path": "Root/Mushrooms_champignon/Mushrooms_champignon",
+              "protocolEntityId": "entity_131533313310458374",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Mushrooms_champignon",
+          "name": "Mushrooms_champignon",
+          "path": "Root/Mushrooms_champignon",
+          "protocolEntityId": "entity_131533313310458371",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              -0.7091578841209412,
+              0,
+              0.7050497531890869
+            ],
+            "scale": [
+              0.9999999403953552,
+              1,
+              0.9999999403953552
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Mushrooms_chanterelle/Materials/Mushrooms_chanterelle",
+                  "name": "Mushrooms_chanterelle",
+                  "path": "Root/Mushrooms_chanterelle/Materials/Mushrooms_chanterelle",
+                  "protocolEntityId": "entity_131533313310458377",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Mushrooms_chanterelle/Materials",
+              "name": "Materials",
+              "path": "Root/Mushrooms_chanterelle/Materials",
+              "protocolEntityId": "entity_131533313310458376",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Mushrooms_chanterelle/Mushrooms_chanterelle",
+              "name": "Mushrooms_chanterelle",
+              "path": "Root/Mushrooms_chanterelle/Mushrooms_chanterelle",
+              "protocolEntityId": "entity_131533313310458378",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Mushrooms_chanterelle",
+          "name": "Mushrooms_chanterelle",
+          "path": "Root/Mushrooms_chanterelle",
+          "protocolEntityId": "entity_131533313310458375",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              -0.669786810874939,
+              0,
+              0.7425534725189209
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Mushrooms_enoki/Materials/Mushrooms_enoki",
+                  "name": "Mushrooms_enoki",
+                  "path": "Root/Mushrooms_enoki/Materials/Mushrooms_enoki",
+                  "protocolEntityId": "entity_131533313310458381",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Mushrooms_enoki/Materials",
+              "name": "Materials",
+              "path": "Root/Mushrooms_enoki/Materials",
+              "protocolEntityId": "entity_131533313310458380",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Mushrooms_enoki/Mushrooms_enoki",
+              "name": "Mushrooms_enoki",
+              "path": "Root/Mushrooms_enoki/Mushrooms_enoki",
+              "protocolEntityId": "entity_131533313310458382",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Mushrooms_enoki",
+          "name": "Mushrooms_enoki",
+          "path": "Root/Mushrooms_enoki",
+          "protocolEntityId": "entity_131533313310458379",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0.7613246440887451,
+              0,
+              0.6483708620071411
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Mushrooms_eryngii/Materials/Mushrooms_eryngii",
+                  "name": "Mushrooms_eryngii",
+                  "path": "Root/Mushrooms_eryngii/Materials/Mushrooms_eryngii",
+                  "protocolEntityId": "entity_131533313310458385",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Mushrooms_eryngii/Materials",
+              "name": "Materials",
+              "path": "Root/Mushrooms_eryngii/Materials",
+              "protocolEntityId": "entity_131533313310458384",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Mushrooms_eryngii/Mushrooms_eryngii",
+              "name": "Mushrooms_eryngii",
+              "path": "Root/Mushrooms_eryngii/Mushrooms_eryngii",
+              "protocolEntityId": "entity_131533313310458386",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Mushrooms_eryngii",
+          "name": "Mushrooms_eryngii",
+          "path": "Root/Mushrooms_eryngii",
+          "protocolEntityId": "entity_131533313310458383",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              -0.608177900314331,
+              0,
+              0.7938007712364197
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Mushrooms_fly_agaric/Materials/Mushrooms_fly_agaric",
+                  "name": "Mushrooms_fly_agaric",
+                  "path": "Root/Mushrooms_fly_agaric/Materials/Mushrooms_fly_agaric",
+                  "protocolEntityId": "entity_131533313310458389",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Mushrooms_fly_agaric/Materials",
+              "name": "Materials",
+              "path": "Root/Mushrooms_fly_agaric/Materials",
+              "protocolEntityId": "entity_131533313310458388",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Mushrooms_fly_agaric/Mushrooms_fly_agaric",
+              "name": "Mushrooms_fly_agaric",
+              "path": "Root/Mushrooms_fly_agaric/Mushrooms_fly_agaric",
+              "protocolEntityId": "entity_131533313310458390",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Mushrooms_fly_agaric",
+          "name": "Mushrooms_fly_agaric",
+          "path": "Root/Mushrooms_fly_agaric",
+          "protocolEntityId": "entity_131533313310458387",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              -0.7260749936103821,
+              0,
+              0.6876155138015747
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Mushrooms_honey/Materials/Mushrooms_honey",
+                  "name": "Mushrooms_honey",
+                  "path": "Root/Mushrooms_honey/Materials/Mushrooms_honey",
+                  "protocolEntityId": "entity_131533313310458393",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Mushrooms_honey/Materials",
+              "name": "Materials",
+              "path": "Root/Mushrooms_honey/Materials",
+              "protocolEntityId": "entity_131533313310458392",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Mushrooms_honey/Mushrooms_honey",
+              "name": "Mushrooms_honey",
+              "path": "Root/Mushrooms_honey/Mushrooms_honey",
+              "protocolEntityId": "entity_131533313310458394",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Mushrooms_honey",
+          "name": "Mushrooms_honey",
+          "path": "Root/Mushrooms_honey",
+          "protocolEntityId": "entity_131533313310458391",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              -0.6029849648475647,
+              0,
+              0.7977525591850281
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Presents_square/Materials/Presents_square",
+                  "name": "Presents_square",
+                  "path": "Root/Presents_square/Materials/Presents_square",
+                  "protocolEntityId": "entity_131533313310458397",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Presents_square/Materials",
+              "name": "Materials",
+              "path": "Root/Presents_square/Materials",
+              "protocolEntityId": "entity_131533313310458396",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Presents_square/Presents_square",
+              "name": "Presents_square",
+              "path": "Root/Presents_square/Presents_square",
+              "protocolEntityId": "entity_131533313310458398",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Presents_square",
+          "name": "Presents_square",
+          "path": "Root/Presents_square",
+          "protocolEntityId": "entity_131533313310458395",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Presents_purple/Materials/Presents_purple",
+                  "name": "Presents_purple",
+                  "path": "Root/Presents_purple/Materials/Presents_purple",
+                  "protocolEntityId": "entity_131533313310458401",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Presents_purple/Materials",
+              "name": "Materials",
+              "path": "Root/Presents_purple/Materials",
+              "protocolEntityId": "entity_131533313310458400",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Presents_purple/Presents_purple",
+              "name": "Presents_purple",
+              "path": "Root/Presents_purple/Presents_purple",
+              "protocolEntityId": "entity_131533313310458402",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Presents_purple",
+          "name": "Presents_purple",
+          "path": "Root/Presents_purple",
+          "protocolEntityId": "entity_131533313310458399",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Presents_heart/Materials/Presents_heart",
+                  "name": "Presents_heart",
+                  "path": "Root/Presents_heart/Materials/Presents_heart",
+                  "protocolEntityId": "entity_131533313310458405",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Presents_heart/Materials",
+              "name": "Materials",
+              "path": "Root/Presents_heart/Materials",
+              "protocolEntityId": "entity_131533313310458404",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Presents_heart/Presents_heart",
+              "name": "Presents_heart",
+              "path": "Root/Presents_heart/Presents_heart",
+              "protocolEntityId": "entity_131533313310458406",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Presents_heart",
+          "name": "Presents_heart",
+          "path": "Root/Presents_heart",
+          "protocolEntityId": "entity_131533313310458403",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Presents_green/Materials/Presents_green",
+                  "name": "Presents_green",
+                  "path": "Root/Presents_green/Materials/Presents_green",
+                  "protocolEntityId": "entity_131533313310458409",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Presents_green/Materials",
+              "name": "Materials",
+              "path": "Root/Presents_green/Materials",
+              "protocolEntityId": "entity_131533313310458408",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Presents_green/Presents_green",
+              "name": "Presents_green",
+              "path": "Root/Presents_green/Presents_green",
+              "protocolEntityId": "entity_131533313310458410",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Presents_green",
+          "name": "Presents_green",
+          "path": "Root/Presents_green",
+          "protocolEntityId": "entity_131533313310458407",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Presents_blue/Materials/Presents_blue",
+                  "name": "Presents_blue",
+                  "path": "Root/Presents_blue/Materials/Presents_blue",
+                  "protocolEntityId": "entity_131533313310458413",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Presents_blue/Materials",
+              "name": "Materials",
+              "path": "Root/Presents_blue/Materials",
+              "protocolEntityId": "entity_131533313310458412",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Presents_blue/Presents_blue",
+              "name": "Presents_blue",
+              "path": "Root/Presents_blue/Presents_blue",
+              "protocolEntityId": "entity_131533313310458414",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Presents_blue",
+          "name": "Presents_blue",
+          "path": "Root/Presents_blue",
+          "protocolEntityId": "entity_131533313310458411",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Presents_6sided/Materials/Presents_6sided",
+                  "name": "Presents_6sided",
+                  "path": "Root/Presents_6sided/Materials/Presents_6sided",
+                  "protocolEntityId": "entity_131533313310458417",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Presents_6sided/Materials",
+              "name": "Materials",
+              "path": "Root/Presents_6sided/Materials",
+              "protocolEntityId": "entity_131533313310458416",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Presents_6sided/Presents_6sided",
+              "name": "Presents_6sided",
+              "path": "Root/Presents_6sided/Presents_6sided",
+              "protocolEntityId": "entity_131533313310458418",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Presents_6sided",
+          "name": "Presents_6sided",
+          "path": "Root/Presents_6sided",
+          "protocolEntityId": "entity_131533313310458415",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Says_A",
+                  "name": "Says_A",
+                  "path": "Root/SimonSays_Title/Materials/Says_A",
+                  "protocolEntityId": "entity_131533313310458421",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Says_S",
+                  "name": "Says_S",
+                  "path": "Root/SimonSays_Title/Materials/Says_S",
+                  "protocolEntityId": "entity_131533313310458422",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Says_S2",
+                  "name": "Says_S2",
+                  "path": "Root/SimonSays_Title/Materials/Says_S2",
+                  "protocolEntityId": "entity_131533313310458423",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Says_Y",
+                  "name": "Says_Y",
+                  "path": "Root/SimonSays_Title/Materials/Says_Y",
+                  "protocolEntityId": "entity_131533313310458424",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Simon_I",
+                  "name": "Simon_I",
+                  "path": "Root/SimonSays_Title/Materials/Simon_I",
+                  "protocolEntityId": "entity_131533313310458425",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Simon_M",
+                  "name": "Simon_M",
+                  "path": "Root/SimonSays_Title/Materials/Simon_M",
+                  "protocolEntityId": "entity_131533313310458426",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Simon_N",
+                  "name": "Simon_N",
+                  "path": "Root/SimonSays_Title/Materials/Simon_N",
+                  "protocolEntityId": "entity_131533313310458427",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Simon_O",
+                  "name": "Simon_O",
+                  "path": "Root/SimonSays_Title/Materials/Simon_O",
+                  "protocolEntityId": "entity_131533313310458428",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Materials/Simon_S",
+                  "name": "Simon_S",
+                  "path": "Root/SimonSays_Title/Materials/Simon_S",
+                  "protocolEntityId": "entity_131533313310458429",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/SimonSays_Title/Materials",
+              "name": "Materials",
+              "path": "Root/SimonSays_Title/Materials",
+              "protocolEntityId": "entity_131533313310458420",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Says_A/Says_A",
+                  "name": "Says_A",
+                  "path": "Root/SimonSays_Title/Says_A/Says_A",
+                  "protocolEntityId": "entity_131533313310458431",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/SimonSays_Title/Says_A",
+              "name": "Says_A",
+              "path": "Root/SimonSays_Title/Says_A",
+              "protocolEntityId": "entity_131533313310458430",
+              "transform": {
+                "position": [
+                  0.9659906029701233,
+                  0,
+                  0.005815953016281128
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Says_S/Says_S",
+                  "name": "Says_S",
+                  "path": "Root/SimonSays_Title/Says_S/Says_S",
+                  "protocolEntityId": "entity_131533313310458433",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/SimonSays_Title/Says_S",
+              "name": "Says_S",
+              "path": "Root/SimonSays_Title/Says_S",
+              "protocolEntityId": "entity_131533313310458432",
+              "transform": {
+                "position": [
+                  0.47362253069877625,
+                  0,
+                  0.003726391354575753
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Says_S2/Says_S2",
+                  "name": "Says_S2",
+                  "path": "Root/SimonSays_Title/Says_S2/Says_S2",
+                  "protocolEntityId": "entity_131533313310458435",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/SimonSays_Title/Says_S2",
+              "name": "Says_S2",
+              "path": "Root/SimonSays_Title/Says_S2",
+              "protocolEntityId": "entity_131533313310458434",
+              "transform": {
+                "position": [
+                  1.9654803276062012,
+                  0,
+                  0.0037263836711645126
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Says_Y/Says_Y",
+                  "name": "Says_Y",
+                  "path": "Root/SimonSays_Title/Says_Y/Says_Y",
+                  "protocolEntityId": "entity_131533313310458437",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/SimonSays_Title/Says_Y",
+              "name": "Says_Y",
+              "path": "Root/SimonSays_Title/Says_Y",
+              "protocolEntityId": "entity_131533313310458436",
+              "transform": {
+                "position": [
+                  1.4820728302001953,
+                  0,
+                  -0.049056366086006165
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Simon_I/Simon_I",
+                  "name": "Simon_I",
+                  "path": "Root/SimonSays_Title/Simon_I/Simon_I",
+                  "protocolEntityId": "entity_131533313310458439",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/SimonSays_Title/Simon_I",
+              "name": "Simon_I",
+              "path": "Root/SimonSays_Title/Simon_I",
+              "protocolEntityId": "entity_131533313310458438",
+              "transform": {
+                "position": [
+                  -1.6360915899276733,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Simon_M/Simon_M",
+                  "name": "Simon_M",
+                  "path": "Root/SimonSays_Title/Simon_M/Simon_M",
+                  "protocolEntityId": "entity_131533313310458441",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/SimonSays_Title/Simon_M",
+              "name": "Simon_M",
+              "path": "Root/SimonSays_Title/Simon_M",
+              "protocolEntityId": "entity_131533313310458440",
+              "transform": {
+                "position": [
+                  -1.2228624820709229,
+                  0,
+                  -0.0027309712022542953
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Simon_N/Simon_N",
+                  "name": "Simon_N",
+                  "path": "Root/SimonSays_Title/Simon_N/Simon_N",
+                  "protocolEntityId": "entity_131533313310458443",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/SimonSays_Title/Simon_N",
+              "name": "Simon_N",
+              "path": "Root/SimonSays_Title/Simon_N",
+              "protocolEntityId": "entity_131533313310458442",
+              "transform": {
+                "position": [
+                  -0.13996794819831848,
+                  0,
+                  0.0001419554464519024
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Simon_O/Simon_O",
+                  "name": "Simon_O",
+                  "path": "Root/SimonSays_Title/Simon_O/Simon_O",
+                  "protocolEntityId": "entity_131533313310458445",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/SimonSays_Title/Simon_O",
+              "name": "Simon_O",
+              "path": "Root/SimonSays_Title/Simon_O",
+              "protocolEntityId": "entity_131533313310458444",
+              "transform": {
+                "position": [
+                  -0.6495854258537292,
+                  0,
+                  -0.00002606238194857724
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/SimonSays_Title/Simon_S/Simon_S",
+                  "name": "Simon_S",
+                  "path": "Root/SimonSays_Title/Simon_S/Simon_S",
+                  "protocolEntityId": "entity_131533313310458447",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/SimonSays_Title/Simon_S",
+              "name": "Simon_S",
+              "path": "Root/SimonSays_Title/Simon_S",
+              "protocolEntityId": "entity_131533313310458446",
+              "transform": {
+                "position": [
+                  -1.9630672931671143,
+                  0,
+                  0.0037263960111886263
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/SimonSays_Title",
+          "name": "SimonSays_Title",
+          "path": "Root/SimonSays_Title",
+          "protocolEntityId": "entity_131533313310458419",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.7071068286895752,
+              0,
+              0,
+              0.7071067094802856
+            ],
+            "scale": [
+              1,
+              0.9999999403953552,
+              0.9999999403953552
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [],
+              "entityId": "scene:myscene:Root/Glow_Title/Glow_1",
+              "name": "Glow_1",
+              "path": "Root/Glow_Title/Glow_1",
+              "protocolEntityId": "entity_131533313310458449",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Glow_Title",
+          "name": "Glow_Title",
+          "path": "Root/Glow_Title",
+          "protocolEntityId": "entity_131533313310458448",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.7071068286895752,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              46.62101364135742,
+              2.41333270072937,
+              7.20781946182251
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Pad/Materials/Red_Cube_Mat",
+                  "name": "Red_Cube_Mat",
+                  "path": "Root/Pad/Materials/Red_Cube_Mat",
+                  "protocolEntityId": "entity_131533313310458452",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Pad/Materials",
+              "name": "Materials",
+              "path": "Root/Pad/Materials",
+              "protocolEntityId": "entity_131533313310458451",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [],
+              "entityId": "scene:myscene:Root/Pad/Pad",
+              "name": "Pad",
+              "path": "Root/Pad/Pad",
+              "protocolEntityId": "entity_131533313310458453",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Pad",
+          "name": "Pad",
+          "path": "Root/Pad",
+          "protocolEntityId": "entity_131533313310458450",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.7071070671081543,
+              2.9802318834981634e-8,
+              0,
+              0.7071064710617065
+            ],
+            "scale": [
+              0.08933340013027191,
+              0.08933335542678833,
+              0.08933334052562714
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "id": "scene:myscene",
+      "name": "MyScene",
+      "rootCount": 22,
+      "sourcePath": "Sources/Scenes/MyScene.usda",
+      "warnings": [],
+      "runtimeSceneKey": "Scenes/MyScene"
+    }
+  ],
+  "schemaVersion": "0.1",
+  "scope": "bundle_scenes",
+  "source": "pack_editor_bundle",
+  "sourceTool": "export_bundle_scene_manifest",
+  "warnings": [],
+  "runtimeSceneRoot": "Sources"
+}

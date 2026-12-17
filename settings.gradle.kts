@@ -31,4 +31,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "simonsays"
 include(":app")
-include(":editor-asset")
